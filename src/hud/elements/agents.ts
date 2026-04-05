@@ -119,6 +119,18 @@ const AGENT_TYPE_CODES: Record<string, string> = {
   'document-specialist': 'D', // sonnet
 
   // ============================================================
+  // CASINO LANE
+  // ============================================================
+  // Dealer - 'dl' for Dealer
+  'dealer': 'dl',            // sonnet
+
+  // Pit Boss - 'pb' for Pit Boss
+  'pit-boss': 'pb',          // sonnet
+
+  // Card Counter - 'cc' for Card Counter
+  'card-counter': 'cc',      // sonnet
+
+  // ============================================================
   // BACKWARD COMPATIBILITY (Deprecated)
   // ============================================================
   // Researcher - 'r' for Researcher (deprecated, points to document-specialist)
@@ -311,6 +323,8 @@ export function renderAgentsDetailed(agents: ActiveAgent[]): string | null {
     if (name === 'ux-researcher') name = 'uxr';
     if (name === 'information-architect') name = 'ia';
     if (name === 'product-analyst') name = 'pa';
+    if (name === 'pit-boss') name = 'pb';
+    if (name === 'card-counter') name = 'cc';
 
     // Add duration if significant
     const durationMs = now - a.startTime.getTime();
@@ -368,6 +382,9 @@ function getShortAgentName(agentType: string): string {
     'ux-researcher': 'uxr',
     'information-architect': 'ia',
     'product-analyst': 'pa',
+    // Casino Lane
+    'pit-boss': 'pb',
+    'card-counter': 'cc',
     // Backward compat
     'researcher': 'dep-exp',
   };

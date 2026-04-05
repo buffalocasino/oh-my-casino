@@ -28,6 +28,8 @@ Direct writes OK for: `~/.claude/**`, `.omc/**`, `.claude/**`, `CLAUDE.md`, `AGE
 Prefix: `oh-my-claudecode:`. See `agents/*.md` for full prompts.
 
 explore (haiku), analyst (opus), planner (opus), architect (opus), debugger (sonnet), executor (sonnet), verifier (sonnet), tracer (sonnet), security-reviewer (sonnet), code-reviewer (opus), test-engineer (sonnet), designer (sonnet), writer (haiku), qa-tester (sonnet), scientist (sonnet), document-specialist (sonnet), git-master (sonnet), code-simplifier (opus), critic (opus)
+
+Casino lane: dealer (sonnet), pit-boss (sonnet), card-counter (sonnet)
 </agent_catalog>
 
 <tools>
